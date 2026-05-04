@@ -69,3 +69,10 @@ Example Output:
 
 ```bash
 pip install -r requirements.txt
+
+---
+
+## 6. Usage
+
+```bash
+streamlit run app.py
